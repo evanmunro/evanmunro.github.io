@@ -76,7 +76,7 @@
       <div class="panel panel-default">
         <div class="panel-body">
           <p><strong>Robust Signal Maximization in Spillover Experiments 
-          </strong>  (with Kirill Borusyak and Peter Hull). July 2026. </p>
+          </strong>  (with Kirill Borusyak and Peter Hull). November 2026. </p>
             <p class="text-primary">
             </p>
         <div class="btn-group-xs">
@@ -88,13 +88,16 @@
         <div class="collapse" id="abstractDesign">
             <div class="panel-body">
               <p class = "text-secondary">
-              We study the optimal design and analysis of experiments for estimating spillover effects. Assuming a known (e.g., linear) exposure mapping, we characterize 
-              the treatment-assignment distribution and regression-based estimator that minimize worst-case asymptotic variance against a broad class of distributions of unobservables. 
-              The design problem yields an intuitive solution in which the planner trades off spillover signal strength against diffusion of spillover variation. The analysis problem yields 
-              a simple recentered instrumental variable estimator to best leverage this variation. This framework produces natural solutions in several benchmark cases - 
-              such as clustered exposure - and suggests computationally tractable approximations for general networks, including bipartite settings. 
-              We illustrate these new tools in semi-synthetic experiments based on two applications from development economics. Our approach yields large standard error reductions in both experiments, 
-              increasing effective sample sizes by 50-100% or more.
+              We study the optimal design and analysis of experiments for estimating
+spillover effects. Assuming a linear exposure model, we characterize the
+treatment-assignment distribution and regression-based estimator that mini-
+mize worst-case approximate variance against a broad class of distributions of
+unobservables. The design problem yields an intuitive solution in which the
+planner trades off spillover signal strength against dispersion of spillover vari-
+ation. The analysis problem yields a simple recentered instrumental variable
+estimator. We illustrate these new tools in semi-synthetic experiments based
+on three applications from development economics. Our approach yields large
+variance reductions, increasing effective sample sizes by 44-266%.
            </p>
             </div>
           </div>
@@ -104,9 +107,9 @@
       <div class="panel panel-default">
         <div class="panel-body">
           <p><strong>Causal Inference under Interference through Designed Markets. 
-          </strong>  March 2026. </p>
+          </strong>  November 2026. </p>
             <p class="text-primary">
-              <strong> R&R at the Journal of the American Statistical Association </strong>
+              <strong> Major Revision at the Journal of the American Statistical Association </strong>
             </p>
         <div class="btn-group-xs">
           <a class="btn btn-primary" data-toggle="collapse" href="#abstractJMP" role="button" aria-expanded="false" aria-controls="collapseExample">
@@ -117,12 +120,16 @@
         <div class="collapse" id="abstractJMP">
             <div class="panel-body">
               <p class = "text-secondary">
-              In auction and matching markets, estimating the welfare effects of demand-side treatments is challenging because of 
-              spillovers through the mechanism. We develop a quasi-experimental approach that avoids parametric assumptions typically imposed by 
-              structural methods. For a class of strategy-proof “cutoff” mechanisms, we propose an estimator that runs a weighted and 
-              perturbed version of the mechanism on data from a single market. The estimator is semi-parametrically efficient, asymptotically normal, 
-              and robust to a wide class of demand-side specifications. We propose spillover-aware targeting rules with vanishing asymptotic regret. 
-              Empirically, spillovers diminish the effect of information on inequality in Chilean schools.
+              Interactions among buyers make it challenging to evaluate the impact of buyer-side treatments in a single market, 
+              even with data from a randomized trial. In many auction and matching markets, 
+              however, a centralized mechanism allocates goods and imposes useful structure on these interactions. 
+              For a class of "cutoff" mechanisms, we introduce a continuum-market model of counterfactuals, where buyers 
+              interact only through the cutoffs. Under unconfoundedness, we propose an estimator for the Global Treatment Effect 
+              that runs a weighted and perturbed version of the mechanism on data from a single market. The estimator is 
+              asymptotically normal and semi-parametrically efficient. We characterize optimal spillover-aware treatment rules 
+              and propose a policy learning approach with vanishing regret. For counterfactuals defined in the observed finite market, 
+              inference is conservative and the regret rate is unchanged. Empirically, spillovers diminish the effect of information on 
+              inequality in the Chilean school system.
            </p>
             </div>
           </div>
